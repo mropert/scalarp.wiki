@@ -1,7 +1,9 @@
 The JSON schema used for communication between the C++ application and the chromium app.
 
 If a tag is found, the schema is the following :
-    {
+
+```json```
+{
     "scalarp":
     {
         "version": "0.1.0",
@@ -22,4 +24,5 @@ If a tag is found, the schema is the following :
             "code": "SUCCESS"
         }
     }
-    }
+}
+```
