@@ -6,13 +6,13 @@ If a tag is found, the schema is the following :
 {
     "scalarp":
     {
-        "version": "0.1.0",
-        "libnfc-version": "1.7.1",
-        "nfc-reader": "ACS \/ ACR122U PICC Interface",
+        "version": "X.Y.Z",
+        "libnfc-version": "1.2.3",
+        "nfc-reader": "READER NAME",
         "nfc-tag":
         {
-            "uuid": "0ebbbb80",
-            "type": "MIFARE CLASSIC 1K",
+            "uuid": "deadbeef",
+            "type": "Tag Type",
             "data":
             {
                 "size": "16",
@@ -22,6 +22,23 @@ If a tag is found, the schema is the following :
         "status":
         {
             "code": "SUCCESS"
+        }
+    }
+}
+```
+
+In case of error, the json will display 
+
+```json```
+{
+    "scalarp":
+    {
+        "version": "X.Y.Z",
+        "libnfc-version": "1.2.3",
+        "status":
+        {
+            "code": "ERROR",
+            "message": "Error Message"
         }
     }
 }
